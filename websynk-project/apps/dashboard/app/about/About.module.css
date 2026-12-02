@@ -1,0 +1,17 @@
+.layout { display: grid; gap: clamp(28px, 5vw, 56px); }
+.story { max-width: 72ch; }
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.grid, .steps, .office { display: grid; gap: 16px; }
+.grid, .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card, .steps li { min-width: 0; background: #fff; border: 1px solid #dbe2d4; border-radius: 8px; padding: 20px; }
+.card h3 { margin-top: 0; }
+.card a { display: inline-flex; align-items: center; min-height: 44px; }
+.steps { margin: 0; padding: 0; list-style-position: inside; }
+.steps li::marker { font-weight: 700; color: #315622; }
+.steps li h3 { margin-top: 8px; }
+.office { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: clamp(18px, 4vw, 34px); background: #e9efdf; border-radius: 8px; }
+.office address { font-style: normal; line-height: 1.7; }
+.office a.cta { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border-radius: 5px; background: #172629; color: #fff; text-decoration: none; font-weight: 700; }
+@media (max-width: 660px) {
+  .grid, .steps, .office { grid-template-columns: 1fr; }
+}
